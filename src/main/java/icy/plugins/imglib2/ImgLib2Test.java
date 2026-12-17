@@ -33,7 +33,7 @@ import plugins.tinevez.imglib2icy.VirtualSequence.DimensionArrangement;
 import javax.swing.*;
 
 @IcyPluginName( "ImgLib2 Test")
-@IcyPluginCategory("ImgLib2")
+@IcyPluginCategory("ImgLib2/Test")
 @IcyPluginTags({"ImgLib2", "Test"})
 public class ImgLib2Test< T extends RealType< T > > extends PluginActionable
 {

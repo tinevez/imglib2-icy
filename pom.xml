@@ -14,7 +14,7 @@
     <artifactId>imglib2</artifactId>
     <version>8.0.0-a.8-SNAPSHOT</version>
 
-    <name>ImgLib2 Icy</name>
+    <name>ImgLib2</name>
     <description>ImgLib2 wrappers for Icy sequences</description>
     <url>http://icy.fr/</url>
     <inceptionYear>2015</inceptionYear>

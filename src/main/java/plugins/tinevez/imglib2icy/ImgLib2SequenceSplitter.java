@@ -35,7 +35,7 @@ import plugins.tinevez.imglib2icy.VirtualSequence.DimensionArrangement;
 import javax.swing.*;
 
 @IcyPluginName("ImgLib2 Sequence Splitter")
-@IcyPluginCategory("Sequence")
+@IcyPluginCategory("ImgLib2")
 @IcyPluginTags({"EzPlug", "ImgLib2", "Sequence", "Split"})
 public class ImgLib2SequenceSplitter< T extends NumericType< T > & RealType< T > > extends EzPlug
 {

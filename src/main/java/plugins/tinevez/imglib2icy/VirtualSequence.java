@@ -189,7 +189,7 @@ public class VirtualSequence extends Sequence
 		this.source = source;
 
 		if ( source.numDimensions() != arrangement.numDimensions() )
-		{ throw new IllegalArgumentException( "Source does not have the same dimensionality that of the declared dimension arrangment. Expected "
+		{ throw new IllegalArgumentException( "Source does not have the same dimensionality that of the declared dimension arrangement. Expected "
 				+ arrangement.numDimensions() + " but got " + source.numDimensions() + "." ); }
 
 		sizeX = ( int ) source.dimension( 0 );
@@ -239,14 +239,14 @@ public class VirtualSequence extends Sequence
 		if ( rt instanceof UnsignedByteType )
 		{
 			type = new UnsignedByteType();
-			converter = new RealUnsignedByteConverter( 0, 255 );
+			converter = new RealUnsignedByteConverter( 0, DataType.UBYTE_MAX_VALUE );
 			signed = false;
 			dataType = DataType.UBYTE;
 		}
 		else if ( rt instanceof UnsignedShortType )
 		{
 			type = new UnsignedShortType();
-			converter = new RealUnsignedShortConverter( 0, 65535 );
+			converter = new RealUnsignedShortConverter( 0, DataType.USHORT_MAX_VALUE );
 			signed = false;
 			dataType = DataType.USHORT;
 		}
@@ -389,7 +389,7 @@ public class VirtualSequence extends Sequence
 		return sizeY;
 	}
 
-	@Override
+	/*@Override
 	public ArrayList< IcyBufferedImage > getAllImage() throws UnsupportedOperationException
 	{
 		throw new UnsupportedOperationException( "VirtualSequence cannot return a collection of its content." );
@@ -399,7 +399,7 @@ public class VirtualSequence extends Sequence
 	public ArrayList< VolumetricImage > getAllVolumetricImage() throws UnsupportedOperationException
 	{
 		throw new UnsupportedOperationException( "VirtualSequence cannot return a collection of its content." );
-	}
+	}*/
 
 	public IcyBufferedImage getRef()
 	{
@@ -416,7 +416,7 @@ public class VirtualSequence extends Sequence
 
 	private class VirtualVolumetricImage extends VolumetricImage
 	{
-		@Override
+		/*@Override
 		public ArrayList< IcyBufferedImage > getAllImage() throws UnsupportedOperationException
 		{
 			throw new UnsupportedOperationException( "VirtualVolumetricImage cannot return a collection of its content." );
@@ -426,7 +426,7 @@ public class VirtualSequence extends Sequence
 		public TreeMap< Integer, IcyBufferedImage > getImages() throws UnsupportedOperationException
 		{
 			throw new UnsupportedOperationException( "VirtualVolumetricImage cannot return a collection of its content." );
-		}
+		}*/
 
 		@Override
 		public IcyBufferedImage getImage( final int z )
